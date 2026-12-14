@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-   <a href="https://hits.sh/github.com/githubNULL-COMMANDER/"><img alt="Hits" src="https://hits.sh/github.com/githubNULL-COMMANDER.svg?style=plastic&label=null&extraCount=100000&color=000000&labelColor=000000"/></a>
+   <a href="https://hits.sh/github.com/githubavoidment/"><img alt="Hits" src="https://hits.sh/github.com/githubavoidment.svg?style=plastic&label=null&extraCount=100000&color=000000&labelColor=000000"/></a>
 </p>
 
 <p align="center">
@@ -84,7 +84,7 @@
 </p>
 
 <p align="center">
-<a href="https://hits.sh/github.com/githubNULL-COMMANDER/"><img alt="Hits" src="https://hits.sh/github.com/githubNULL-COMMANDER.svg?view=today-total&style=flat-square&label=gates&color=1d1d1d&labelColor=000000"/></a>
+<a href="https://hits.sh/github.com/githubavoidment/"><img alt="Hits" src="https://hits.sh/github.com/githubavoidment.svg?view=today-total&style=plastic&label=gates&color=000000&labelColor=000000"/></a>
 
 <p align="center">
   <img src="https://cdn.discordapp.com/attachments/790039665536532495/1581488511507234838/Untitled253_20261213084841.png?ex=6b1f4b73&is=6b1df9f3&hm=72fee782bf059fb29dfb69e178f1c241accc7f93c66bec956f014a383eb4005f&" alt="Description" width="750">
